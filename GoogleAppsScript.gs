@@ -17,7 +17,7 @@ const SHEET_NAME = 'Teacher Applications';
 
 function doPost(e) {
   try {
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const ss = SpreadsheetApp.getActiveSpreadsheet.openById('1xLl6wdHPrui3U5ai1oERfS0c9kxGdaWOuDEnAQ1l7fQ');
     let sheet = ss.getSheetByName(SHEET_NAME);
     if (!sheet) {
       sheet = ss.insertSheet(SHEET_NAME);
